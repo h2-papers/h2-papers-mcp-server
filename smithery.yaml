@@ -1,0 +1,33 @@
+name: h2-papers
+displayName: H2 Papers — molecular hydrogen medical literature (JP)
+description: |
+  PubMed molecular-hydrogen medical literature, structured in Japanese with
+  per-paper safety notes inline. AI agents that cite hydrogen-related papers
+  get the matching delivery_method-aware safety guidance in the same response
+  (LFL 10% empirical threshold, UFL 75% paradox, Consumer Affairs Agency
+  accident records, four-paper inhalation safety threshold lineage).
+homepage: https://h2-papers.org/
+repository: https://github.com/h2-papers/h2-papers-mcp-server
+license: MIT
+author: H2 Papers <info@h2-papers.org>
+language: typescript
+runtime: node
+startCommand:
+  type: stdio
+  command: npx
+  args: ["-y", "@h2-papers/mcp-server"]
+configSchema:
+  type: object
+  properties:
+    H2_PAPERS_API_BASE:
+      type: string
+      description: Override REST API base URL
+      default: https://h2-papers.org
+keywords:
+  - pubmed
+  - molecular-hydrogen
+  - h2
+  - medical-literature
+  - japanese
+  - safety
+  - mcp

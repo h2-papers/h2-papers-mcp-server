@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.h2-papers/mcp-server",
+  "title": "水素分子医学文献データベース — Molecular hydrogen medical literature (H2 Papers)",
+  "description": "PubMed molecular-hydrogen medical literature with delivery-aware safety notes inline.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/h2-papers/h2-papers-mcp-server",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@h2-papers/mcp-server",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "@h2-papers/mcp-server",
+  "version": "0.1.0",
+  "description": "PubMed molecular-hydrogen medical literature with delivery-aware safety notes inline.",
+  "author": "H2 Papers <info@h2-papers.org>",
+  "type": "module",
+  "bin": {
+    "h2-papers-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "pubmed",
+    "molecular-hydrogen",
+    "h2",
+    "medical-literature",
+    "japanese"
+  ],
+  "homepage": "https://h2-papers.org/",
+  "repository": "https://github.com/h2-papers/h2-papers-mcp-server",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "io.github.h2-papers/mcp-server"
+}
